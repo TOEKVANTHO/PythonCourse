@@ -1,0 +1,20 @@
+import math
+num_1 = 5
+num_2 = 2
+
+print(num_1 + num_2)
+print(num_1 - num_2)
+print(num_1 * num_2)
+print(num_1 / num_2)
+print(num_1 % num_2)
+print(num_1 // num_2)
+print(num_1 ** num_2)
+
+number_3 = math.sqrt(16) 
+print(number_3)
+
+num_1 += num_2
+print(num_1)
+
+num_1 -= num_2
+print(num_1)
